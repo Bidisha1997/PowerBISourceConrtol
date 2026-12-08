@@ -1,0 +1,56 @@
+table 'Refresh Date Time'
+	lineageTag: 1d1a52f8-b413-4723-8d45-379384f08abe
+
+	column DateTime
+		dataType: string
+		lineageTag: 834dd9d4-9661-4802-aecc-06642c10e2f8
+		summarizeBy: none
+		sourceColumn: DateTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 21c4b31f-3903-45ff-b512-49d8a044b469
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Time
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: c5d3fa7e-dd7a-4bb6-a4d3-9a992075093c
+		summarizeBy: none
+		sourceColumn: Time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	partition 'Refresh Date Time' = m
+		mode: import
+		source =
+				let
+				Source = DateTime.LocalNow(),
+				#"Converted to Table" = #table(1, {{Source}}),
+				#"Renamed Columns" = Table.RenameColumns(#"Converted to Table",{{"Column1", "DateTime"}}),
+				#"Duplicated Column" = Table.DuplicateColumn(#"Renamed Columns", "DateTime", "DateTime - Copy"),
+				#"Renamed Columns1" = Table.RenameColumns(#"Duplicated Column",{{"DateTime - Copy", "Date"}}),
+				#"Changed Type" = Table.TransformColumnTypes(#"Renamed Columns1",{{"Date", type date}}),
+				#"Duplicated Column1" = Table.DuplicateColumn(#"Changed Type", "Date", "Date - Copy"),
+				#"Changed Type1" = Table.TransformColumnTypes(#"Duplicated Column1",{{"Date - Copy", type time}}),
+				#"Removed Columns" = Table.RemoveColumns(#"Changed Type1",{"Date - Copy"}),
+				#"Duplicated Column2" = Table.DuplicateColumn(#"Removed Columns", "DateTime", "DateTime - Copy"),
+				#"Renamed Columns2" = Table.RenameColumns(#"Duplicated Column2",{{"DateTime - Copy", "Time"}}),
+				#"Changed Type2" = Table.TransformColumnTypes(#"Renamed Columns2",{{"Time", type time}})
+				in
+				#"Changed Type2"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

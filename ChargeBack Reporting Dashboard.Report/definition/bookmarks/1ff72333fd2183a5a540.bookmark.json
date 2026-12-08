@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "sr selc.",
+  "name": "1ff72333fd2183a5a540",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "d68146ba6fcd4f6c5b92",
+      "be7bd77496ca196e4ed4",
+      "bca40fe73f8f3b9a09f5",
+      "ee5071ea2c1333fc12dc",
+      "b304d572416dea250bb5",
+      "2b3cb647acd2473d0cc9"
+    ]
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "61c34268c5592c245413",
+    "sections": {
+      "61c34268c5592c245413": {
+        "visualContainers": {}
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

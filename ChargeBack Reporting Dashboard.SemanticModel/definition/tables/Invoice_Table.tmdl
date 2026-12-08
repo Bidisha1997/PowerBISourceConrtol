@@ -1,0 +1,449 @@
+table Invoice_Table
+	lineageTag: 75524db9-edd6-4688-85f5-c585f3ffcb60
+
+	column SALES_ORGANIZATION
+		dataType: string
+		lineageTag: 1f55f7f9-cd6d-45f0-9a3f-db6a74395ccf
+		summarizeBy: none
+		sourceColumn: SALES_ORGANIZATION
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRIBUTION_CHANNEL
+		dataType: string
+		lineageTag: b53b3df4-ba3f-4d67-895e-9eaa5e4835fc
+		summarizeBy: none
+		sourceColumn: DISTRIBUTION_CHANNEL
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVOICE_DATE
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: eb588c06-fb4f-4554-9eb2-26871df1db47
+		summarizeBy: none
+		sourceColumn: INVOICE_DATE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column PRICING_DATE
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: ad982a97-562c-4b55-b575-f7a6cd33525a
+		summarizeBy: none
+		sourceColumn: PRICING_DATE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column SOLD_TO_NUMBER
+		dataType: string
+		lineageTag: 2c69f859-c9c0-4a9a-90e9-f247ad17a6d3
+		summarizeBy: none
+		sourceColumn: SOLD_TO_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOLD_TO_NAME
+		dataType: string
+		lineageTag: 19a6fc69-d9aa-4c76-b5c1-f09ba36ff4ce
+		summarizeBy: none
+		sourceColumn: SOLD_TO_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAYER_NUMBER
+		dataType: string
+		lineageTag: 1f837cf1-6bf8-46f0-83ed-530ba169cb6c
+		summarizeBy: none
+		sourceColumn: PAYER_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAYER_NAME
+		dataType: string
+		lineageTag: 81212553-a83c-4892-8d01-e0322e51359b
+		summarizeBy: none
+		sourceColumn: PAYER_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_ID
+		dataType: string
+		lineageTag: c8245eac-7f4a-46c3-aef8-f226742e0eff
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_NAME
+		dataType: string
+		lineageTag: c254d282-ca73-4b7b-8aa9-e02c38ed12f0
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_NAME2
+		dataType: string
+		lineageTag: 2c5f28bf-a172-4c82-b57c-382c747c880f
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_NAME2
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_STREET
+		dataType: string
+		lineageTag: 9147bd1b-cc5e-4ad2-8ea5-60dfb0682e6e
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_STREET
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_CITY
+		dataType: string
+		lineageTag: f561d86e-36d0-4c7f-95ba-f503e42733f0
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_CITY
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_REGION
+		dataType: string
+		lineageTag: 155dd906-32a3-487d-b10d-ecd0d2c3d158
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_REGION
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_POSTAL_CODE
+		dataType: string
+		lineageTag: db95c7d8-84c8-4ec2-9827-5212567ff3df
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_POSTAL_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_COUNTRY
+		dataType: string
+		lineageTag: 1ab41fef-4852-4a35-96c5-181ca7fb841c
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_COUNTRY
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_DEA_NUMBER
+		dataType: string
+		lineageTag: 210d4f73-0bb4-4b45-90b2-e2dc5aebbb76
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_DEA_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column PARTICIPANT_GPO_ID
+		dataType: string
+		lineageTag: 3d3de941-ade0-42ed-9c6d-2689481913ab
+		summarizeBy: none
+		sourceColumn: PARTICIPANT_GPO_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column BILLING_TYPE
+		dataType: string
+		lineageTag: 1534a4e7-01d2-43ce-a97e-bcda3e309ae4
+		summarizeBy: none
+		sourceColumn: BILLING_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOMER_PO_NUMBER
+		dataType: string
+		lineageTag: 8a4602db-30d9-4cbc-8fe1-e27a7b380a5c
+		summarizeBy: none
+		sourceColumn: CUSTOMER_PO_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVOICE_NUMBER
+		dataType: string
+		lineageTag: 125d56ff-a6b9-43b7-b5b4-9f3284f3cc44
+		summarizeBy: none
+		sourceColumn: INVOICE_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVOICE_ITEM
+		dataType: string
+		lineageTag: 456ed53d-2c9b-4fc7-a35d-fb3942371bbe
+		summarizeBy: none
+		sourceColumn: INVOICE_ITEM
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVOICE_QUANTITY
+		dataType: double
+		lineageTag: 898889d3-c9b6-40e7-8100-96fa92ca18a6
+		summarizeBy: sum
+		sourceColumn: INVOICE_QUANTITY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SALES_UNIT
+		dataType: string
+		lineageTag: 99150103-12de-48d3-9736-d1ccb1530860
+		summarizeBy: none
+		sourceColumn: SALES_UNIT
+
+		annotation SummarizationSetBy = Automatic
+
+	column MATERIAL_NUMBER
+		dataType: string
+		lineageTag: 8ece4361-55aa-4ecd-a9e1-a5356ab5a860
+		summarizeBy: none
+		sourceColumn: MATERIAL_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column MATERIAL_DESCRIPTION
+		dataType: string
+		lineageTag: 6904cea8-fa07-479a-b8c7-5b1934455f31
+		summarizeBy: none
+		sourceColumn: MATERIAL_DESCRIPTION
+
+		annotation SummarizationSetBy = Automatic
+
+	column MATERIAL_GROUP
+		dataType: string
+		lineageTag: a263f0c3-20b4-4147-a842-d6ce1a1d0758
+		summarizeBy: none
+		sourceColumn: MATERIAL_GROUP
+
+		annotation SummarizationSetBy = Automatic
+
+	column BATCH_NUMBER
+		dataType: string
+		lineageTag: be21c63c-efe4-4fc3-8b59-243952653c1c
+		summarizeBy: none
+		sourceColumn: BATCH_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column NDC_NUMBER
+		dataType: string
+		lineageTag: 18a424bc-845c-48ea-af36-4d0db45fe81f
+		summarizeBy: none
+		sourceColumn: NDC_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column LIST_PRICE
+		dataType: double
+		lineageTag: c928330d-084d-4dd4-b953-1e4c8e3d47ea
+		summarizeBy: sum
+		sourceColumn: LIST_PRICE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TOTAL_VALUE
+		dataType: double
+		lineageTag: 906f9394-2e16-4c0d-bab0-65e4494e32ba
+		summarizeBy: sum
+		sourceColumn: TOTAL_VALUE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DOCUMENT_CURRENCY
+		dataType: string
+		lineageTag: 429aefc0-3f56-4335-bdc2-309e34a92a0f
+		summarizeBy: none
+		sourceColumn: DOCUMENT_CURRENCY
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROFIT_CENTER
+		dataType: string
+		lineageTag: 3b201b03-bc45-4be6-b555-55cec6d7a552
+		summarizeBy: none
+		sourceColumn: PROFIT_CENTER
+
+		annotation SummarizationSetBy = Automatic
+
+	column VENDOR_NAME1
+		dataType: string
+		lineageTag: 33a8cffb-e720-4e2e-8302-783813fa6390
+		summarizeBy: none
+		sourceColumn: VENDOR_NAME1
+
+		annotation SummarizationSetBy = Automatic
+
+	column GPO_REBATE_RATE
+		dataType: string
+		lineageTag: a5c5e087-7748-4186-b558-4a7cdb61cb8a
+		summarizeBy: none
+		sourceColumn: GPO_REBATE_RATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column GPO_REBATE_UNIT
+		dataType: string
+		lineageTag: f532968e-cf6d-4563-93dd-b51e13b31470
+		summarizeBy: none
+		sourceColumn: GPO_REBATE_UNIT
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOTAL_GPO_REBATE
+		dataType: string
+		lineageTag: 81acd165-08e1-428a-aa34-0ecbdfc1bebe
+		summarizeBy: none
+		sourceColumn: TOTAL_GPO_REBATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column GPO_FEES_RATE
+		dataType: string
+		lineageTag: ec0fe48e-48fd-4a4a-b9a3-acf1f6f7fb84
+		summarizeBy: none
+		sourceColumn: GPO_FEES_RATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column GPO_FEES_UNIT
+		dataType: string
+		lineageTag: 1ea5faf3-5fd7-49f9-89ce-c37acdc31f57
+		summarizeBy: none
+		sourceColumn: GPO_FEES_UNIT
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOTAL_GPO_FEES
+		dataType: string
+		lineageTag: ad65e463-6d00-4045-ace9-acb541928dbe
+		summarizeBy: none
+		sourceColumn: TOTAL_GPO_FEES
+
+		annotation SummarizationSetBy = Automatic
+
+	column TOTAL_GPO_PAYMENT
+		dataType: string
+		lineageTag: 2bc30788-e585-492c-a7aa-7141a22e57c1
+		summarizeBy: none
+		sourceColumn: TOTAL_GPO_PAYMENT
+
+		annotation SummarizationSetBy = Automatic
+
+	column VENDOR_GPO_NO
+		dataType: string
+		lineageTag: 142faf6e-2cba-4e96-ab95-458b8cb7fd75
+		summarizeBy: none
+		sourceColumn: VENDOR_GPO_NO
+
+		annotation SummarizationSetBy = Automatic
+
+	column NAME_PATIENT_CODE
+		dataType: string
+		lineageTag: b34759e6-b37b-4d29-9907-1038707ebb80
+		summarizeBy: none
+		sourceColumn: NAME_PATIENT_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column SHIP_DATE
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e156f3f3-e2f4-4955-bbbd-e2e1d82725d3
+		summarizeBy: none
+		sourceColumn: SHIP_DATE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column GOODS_ISSUE_DATE
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: cd6e7eb4-c706-4e3f-8fc9-30785fa237e7
+		summarizeBy: none
+		sourceColumn: GOODS_ISSUE_DATE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Original_refernece_No = LOOKUPVALUE(Chargeback_Table[ORIGINAL_INVOICE_REFERENCE],Chargeback_Table[ORIGINAL_INVOICE_REFERENCE],Invoice_Table[INVOICE_NUMBER])
+		lineageTag: 768e52d6-58c2-487b-a99e-6edf5afd1c83
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORDER_NUMBER
+		dataType: string
+		lineageTag: 7e285b99-a52d-4edd-bca8-76495bab9022
+		summarizeBy: none
+		sourceColumn: ORDER_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORDER_ITEM
+		dataType: string
+		lineageTag: f17ba696-b100-4e4f-964a-b3a66b8f2343
+		summarizeBy: none
+		sourceColumn: ORDER_ITEM
+
+		annotation SummarizationSetBy = Automatic
+
+	column RETURN_INVOICE
+		dataType: string
+		lineageTag: 657e535f-dd8a-4664-bce5-ac13b915e5d9
+		summarizeBy: none
+		sourceColumn: RETURN_INVOICE
+
+		annotation SummarizationSetBy = Automatic
+
+	column RETURN_INVOICE_ITEM
+		dataType: string
+		lineageTag: 95318d3c-3733-48f2-9843-f3f8a382992b
+		summarizeBy: none
+		sourceColumn: RETURN_INVOICE_ITEM
+
+		annotation SummarizationSetBy = Automatic
+
+	column RETURN_ORDER
+		dataType: string
+		lineageTag: 341da7f9-ae5b-49f2-96fd-abda869f53ae
+		summarizeBy: none
+		sourceColumn: RETURN_ORDER
+
+		annotation SummarizationSetBy = Automatic
+
+	column RETURN_ITEM
+		dataType: string
+		lineageTag: 9e141ef1-4c7e-42bf-9dee-51cdf1c8fb04
+		summarizeBy: none
+		sourceColumn: RETURN_ITEM
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Invoice_Table = m
+		mode: import
+		source = ```
+				let
+				    Source = Value.NativeQuery(Snowflake.Databases("sja52241.us-east-1.privatelink.snowflakecomputing.com","ALXN_ADP_PRD_WH",[Implementation="2.0"]){[Name="ALXN_ADP_PRD_DB"]}[Data], "select * from alxn_adp_prd_db.commercial.V_SAP_INVC", null, [EnableFolding=true])
+				   
+				in
+				    #"Source"
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

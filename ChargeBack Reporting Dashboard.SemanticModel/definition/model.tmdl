@@ -1,0 +1,23 @@
+model Model
+	culture: en-GB
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Refresh Date Time","Invoice_Table","Chargeback_Table","Chargeback_Table with query","Invoice_Wo_Chargeback","DIM_EMP_RSTR","Super User"]
+
+annotation PBI_ProTooling = ["CalcGroup","DevMode"]
+
+ref table 'Refresh Date Time'
+ref table Invoice_Table
+ref table Chargeback_Table
+ref table 'Chargeback_Table with query'
+ref table Invoice_Wo_Chargeback
+ref table DIM_EMP_RSTR
+ref table 'Super User'
+
+ref cultureInfo en-GB
+

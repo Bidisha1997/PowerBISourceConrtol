@@ -1,0 +1,52 @@
+table 'Super User'
+	lineageTag: 12f2c13e-b768-4a97-bf42-194abd81e57c
+
+	column EMPLOYEE_NAME
+		dataType: string
+		lineageTag: 0a1d8a4d-e69f-49b5-82b4-2780d70c77cb
+		summarizeBy: none
+		sourceColumn: EMPLOYEE_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMPLOYEE_PRID_IDENTIFIER
+		dataType: string
+		lineageTag: b4e5e9d6-821b-4245-9762-da8c5ff44376
+		summarizeBy: none
+		sourceColumn: EMPLOYEE_PRID_IDENTIFIER
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMPLOYEE_EMAIL
+		dataType: string
+		lineageTag: 26d2afd3-99f2-48dc-b125-239921157ec2
+		summarizeBy: none
+		sourceColumn: EMPLOYEE_EMAIL
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Super User' = m
+		mode: import
+		source =
+				let
+				    Source = SharePoint.Files("https://azcollaboration.sharepoint.com/sites/TSP1938", [ApiVersion = 15]),
+				    FilteredFolder = Table.SelectRows(
+				        Source,
+				        each Text.Contains([Folder Path], "/NEXUS Config Files [DO NOT DELETE]/Super Users/")
+				    ),
+				    FilteredFile = Table.SelectRows(
+				        FilteredFolder,
+				        each [Name] = "Super_User_List_PROD.xlsx"
+				    ),
+				    FileContent = FilteredFile{0}[Content],
+				    Workbook = Excel.Workbook(FileContent, true, true),
+				    AdhocSheet = Workbook{[Item = "Adhoc Manual Access", Kind = "Sheet"]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(AdhocSheet,{{"Employee Name", "EMPLOYEE_NAME"}, {"EMP_EXT_ID", "EMPLOYEE_PRID_IDENTIFIER"}, {"UserEmail", "EMPLOYEE_EMAIL"}}),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Renamed Columns",{"EMPLOYEE_NAME", "EMPLOYEE_PRID_IDENTIFIER", "EMPLOYEE_EMAIL"})
+				in
+				    #"Removed Other Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

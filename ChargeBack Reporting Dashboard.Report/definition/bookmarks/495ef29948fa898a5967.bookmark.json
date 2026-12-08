@@ -1,0 +1,1168 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Chargeback Clear",
+  "name": "495ef29948fa898a5967",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "cf6c2d40d97a2d71a524",
+      "551b6d6e204c3826e79d",
+      "df51e1df997a5ca6e0ff",
+      "b6fd5910e7bc2025246c",
+      "5cf7de3a9787012b02b0",
+      "5582f314bbc3bcfd15d0",
+      "ecc950c8acb1d39600aa"
+    ]
+  },
+  "explorationState": {
+    "version": "1.11",
+    "activeSection": "c3332632ca6f7b70b959",
+    "sections": {
+      "c3332632ca6f7b70b959": {
+        "visualContainers": {
+          "004ace7cf5a10d200d8c": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "0054fc613a0da6aaedb4": {
+            "singleVisual": {
+              "visualType": "azureMap",
+              "objects": {},
+              "projections": {
+                "Size": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Measure"
+                        }
+                      },
+                      "Property": "Total Calls MQY"
+                    }
+                  }
+                ],
+                "X": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "DIM_CUST"
+                        }
+                      },
+                      "Property": "Longitude"
+                    }
+                  }
+                ],
+                "Y": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "DIM_CUST"
+                        }
+                      },
+                      "Property": "Latitude"
+                    }
+                  }
+                ]
+              },
+              "parameters": {
+                "Size": [
+                  {
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Parameter1"
+                          }
+                        },
+                        "Property": "Parameter1"
+                      }
+                    },
+                    "index": 0,
+                    "length": 1
+                  }
+                ]
+              },
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "13e3858b70000f8da46a": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "3506f364177c75b4b17c": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "45b8a1390d5ba9879d88": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "5582f314bbc3bcfd15d0": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "9057002abd40579b1cd0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Invoice Date"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Between'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Invoice Date"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Invoice Date"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "5cf7de3a9787012b02b0": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "1a7f8546d0e757a737bc",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Material"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Material"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "5ecd89b1fbe1778768fd": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "66eff16cd41150e39f69": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "76fd8c7551b0242fc983": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "9007af00e102ef920276": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "91ed4ddf54bb649327fb": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "b3017e9a77d8dac4a21b": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "b6fd5910e7bc2025246c": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6ce10944bcda0ad00d04",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Material Description"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Material Description"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "be4bdd5397aa41eb4032": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "da260928918e2e222bb6": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "809baca4434d20d6e3a0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Invoice No."
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "754c242c6640860ac501",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Chargeback Invoice #"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "90d8b9d6166b3d161007",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Item"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "136e5ec02dd5264379ee",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Chargeback Line"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "439122e2e0212d5a1c73",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Material"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "6a3c52c1232bceee6703",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "NDC ID"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "1026a790b520831a6e00",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Material Description"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3e4f92934cab9d3cbd41",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Quantity"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3fc4d474ab8bc5779920",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Billing Date"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "07dc870e771b3e001ea8",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "SAP Invoice Amount"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f44b485ce7d00c15a29a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Bill-To"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b3d6e0aca13204ae109e",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Bill-To-Desc"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b7927a40404b072d6980",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Ship-To"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "61c58d1ae295d3a0b807",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Ship-To-Desc"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "bd7280dac644b99cd675",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Bill Doc Type"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ee7520414b64621e2980",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "WAC Price"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "453616da7a6bc492ebde",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Contract Price"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7c38e760c90b904c5960",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Contract ID"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "733e1b035ec54d41c40d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Sold To ID"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ba4dc83047250c053986",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Sold To Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "2706634d9347c6268d9d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Ship To ID"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "856b1ab7536cb1303664",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Ship To Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a9ccf7df986a0a088ad9",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Product ID"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b7f894a1ce50a50e272a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Product Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "c6fccbddbddcdc87a020",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Qty"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "09d44368a0ec2ea99e28",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Invoice Date"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "d3e01e38aa29733d062a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Memo No."
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "507ff17ae86ecc7c8cdb",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "GL Account"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a01ec9c5ecbd5800800c",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Credit Memo Amount"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "22b453e00b39033ec797",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Calculated Chargeback Amount"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f76360083c93c2a4a238",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Chargeback Difference"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9a189920ab9dc64a0e36",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Review ID"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "89ef46cac0310b27d03a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Review Description"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "tableEx",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "IC Invoice Date"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "df51e1df997a5ca6e0ff": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "9f0c34f66618c5063cd1",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "GL Account"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "GL Account"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "ecc950c8acb1d39600aa": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6d27ae4f1d38a9a75be4",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Billing Date"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "c",
+                                "Entity": "Chargeback_Table with query",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "Comparison": {
+                                    "ComparisonKind": 2,
+                                    "Left": {
+                                      "Column": {
+                                        "Expression": {
+                                          "SourceRef": {
+                                            "Source": "c"
+                                          }
+                                        },
+                                        "Property": "Billing Date"
+                                      }
+                                    },
+                                    "Right": {
+                                      "Literal": {
+                                        "Value": "datetime'2025-02-10T00:00:00'"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "data": [
+                    {
+                      "properties": {
+                        "startDate": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "datetime'2025-02-10T00:00:00'"
+                            }
+                          }
+                        },
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Between'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Billing Date"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Billing Date"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "551b6d6e204c3826e79d": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "d19ea22db7b07cc5399a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Contract ID"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Contract ID"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "cf6c2d40d97a2d71a524": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "38fc04490d3338355418",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Bill Doc Type"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Chargeback_Table with query"
+                        }
+                      },
+                      "Property": "Bill Doc Type"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

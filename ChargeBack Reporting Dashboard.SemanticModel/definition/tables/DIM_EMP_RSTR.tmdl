@@ -1,0 +1,60 @@
+table DIM_EMP_RSTR
+	lineageTag: 5230ec19-389b-4968-8457-ee6a69601f34
+
+	column EMPLOYEE_NAME
+		dataType: string
+		lineageTag: 863c188f-9437-4c23-a171-9f7b539dd123
+		summarizeBy: none
+		sourceColumn: EMPLOYEE_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMPLOYEE_PRID_IDENTIFIER
+		dataType: string
+		lineageTag: 7b76c944-b028-409c-b266-499fbf48f59d
+		summarizeBy: none
+		sourceColumn: EMPLOYEE_PRID_IDENTIFIER
+
+		annotation SummarizationSetBy = Automatic
+
+	column Employee =
+			
+			VAR _name = TRIM ( DIM_EMP_RSTR[EMPLOYEE_NAME] )
+			VAR _pos = SEARCH ( " ", _name, 1, 0 )
+			VAR _firstName =
+			    IF ( _pos > 0, LEFT ( _name, _pos - 1 ), _name )
+			VAR _lastName =
+			    IF ( _pos > 0, TRIM ( MID ( _name, _pos + 1, LEN ( _name ) ) ), "" )
+			VAR _first =
+			    UPPER ( LEFT ( _firstName, 1 ) ) & LOWER ( MID ( _firstName, 2, LEN ( _firstName ) ) )
+			VAR _last =
+			    UPPER ( LEFT ( _lastName, 1 ) ) & LOWER ( MID ( _lastName, 2, LEN ( _lastName ) ) )
+			RETURN
+			    TRIM ( _first & " " & _last )
+		lineageTag: be8b6722-3fc5-4d7a-8228-897105870b8b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMPLOYEE_EMAIL
+		dataType: string
+		lineageTag: dd585f35-3e19-49d7-be1c-9364b22367e8
+		summarizeBy: none
+		sourceColumn: EMPLOYEE_EMAIL
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DIM_EMP_RSTR = m
+		mode: import
+		source =
+				let
+				    Source = Value.NativeQuery(Snowflake.Databases("sja52241.us-east-1.privatelink.snowflakecomputing.com","ALXN_ADP_PRD_WH",[Implementation="2.0"]){[Name="ALXN_ADP_PRD_DB"]}[Data], "select  employee_name, employee_prid_identifier,#(lf)        employee_prid_identifier || '@astrazeneca.net' as employee_email#(lf)from refined_comm_nexus.dim_employee_roster#(lf)where representative_status = 'Active' and is_active = 'Y'  and CRTL_FAILR_FLAG='N'", null, [EnableFolding=true]),
+				    #"Appended Query" = Table.Combine({Source, #"Super User"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Appended Query",{{"EMPLOYEE_NAME", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

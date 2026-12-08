@@ -1,0 +1,584 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "da260928918e2e222bb6",
+  "position": {
+    "x": 41.813083015547079,
+    "y": 155.71768847169258,
+    "z": 17000,
+    "height": 569.52302728072743,
+    "width": 1283.2290994426517,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Invoice No."
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Invoice No.",
+              "nativeQueryRef": "Invoice No."
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Chargeback Invoice #"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Chargeback Invoice #",
+              "nativeQueryRef": "Chargeback Invoice #"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Item"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Item",
+              "nativeQueryRef": "Item"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Chargeback Line"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Chargeback Line",
+              "nativeQueryRef": "Chargeback Line"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Material"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Material",
+              "nativeQueryRef": "Material"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "NDC ID"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.NDC ID",
+              "nativeQueryRef": "NDC ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Material Description"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Material Description",
+              "nativeQueryRef": "Material Description"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Quantity"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Quantity",
+              "nativeQueryRef": "Quantity"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Billing Date"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Billing Date",
+              "nativeQueryRef": "Billing Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "SAP Invoice Amount"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.SAP Invoice Amount",
+              "nativeQueryRef": "SAP Invoice Amount"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Bill-To"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Bill-To",
+              "nativeQueryRef": "Bill-To"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Bill-To-Desc"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Bill-To-Desc",
+              "nativeQueryRef": "Bill-To-Desc"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Ship-To"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Ship-To",
+              "nativeQueryRef": "Ship-To"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Ship-To-Desc"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Ship-To-Desc",
+              "nativeQueryRef": "Ship-To-Desc"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Bill Doc Type"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Bill Doc Type",
+              "nativeQueryRef": "Bill Doc Type"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "WAC Price"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.WAC Price",
+              "nativeQueryRef": "WAC Price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Contract Price"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Contract Price",
+              "nativeQueryRef": "Contract Price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Contract ID"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Contract ID",
+              "nativeQueryRef": "Contract ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "IC Sold To ID"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.IC Sold To ID",
+              "nativeQueryRef": "IC Sold To ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "IC Sold To Name"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.IC Sold To Name",
+              "nativeQueryRef": "IC Sold To Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "IC Ship To ID"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.IC Ship To ID",
+              "nativeQueryRef": "IC Ship To ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "IC Ship To Name"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.IC Ship To Name",
+              "nativeQueryRef": "IC Ship To Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "IC Product ID"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.IC Product ID",
+              "nativeQueryRef": "IC Product ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "IC Product Name"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.IC Product Name",
+              "nativeQueryRef": "IC Product Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "IC Qty"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.IC Qty",
+              "nativeQueryRef": "IC Qty"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "IC Invoice Date"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.IC Invoice Date",
+              "nativeQueryRef": "IC Invoice Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Memo No."
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Memo No.",
+              "nativeQueryRef": "Memo No."
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "GL Account"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.GL Account",
+              "nativeQueryRef": "GL Account"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "IC Credit Memo Amount"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.IC Credit Memo Amount",
+              "nativeQueryRef": "IC Credit Memo Amount"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Calculated Chargeback Amount"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Calculated Chargeback Amount",
+              "nativeQueryRef": "Calculated Chargeback Amount"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Chargeback Difference"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Chargeback Difference",
+              "nativeQueryRef": "Chargeback Difference"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Review ID"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Review ID",
+              "nativeQueryRef": "Review ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Chargeback_Table with query"
+                    }
+                  },
+                  "Property": "Review Description"
+                }
+              },
+              "queryRef": "Chargeback_Table with query.Review Description",
+              "nativeQueryRef": "Review Description"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Chargeback_Table with query"
+                  }
+                },
+                "Property": "IC Invoice Date"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

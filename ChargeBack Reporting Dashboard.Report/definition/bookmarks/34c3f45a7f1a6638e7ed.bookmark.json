@@ -1,0 +1,1699 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "WO Chargeback clear",
+  "name": "34c3f45a7f1a6638e7ed",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "03bc8c6b934758cf8a0d",
+      "cb90427595c0b7e40833",
+      "82c1601f084e391c0156"
+    ]
+  },
+  "explorationState": {
+    "version": "1.11",
+    "activeSection": "565a5ebb987b8145b103",
+    "sections": {
+      "565a5ebb987b8145b103": {
+        "visualContainers": {
+          "cfd1f5a35e8cfd4927c4": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "da2cf630f384feb54907": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "c26eeadd4221971cb01f": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "166dad47f3449147d739": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "4844571873d1afed3269": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "65753860024cb7a796bc",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "INVOICE_DATE"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "startDate": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "datetime'2025-01-01T00:00:00'"
+                            }
+                          }
+                        },
+                        "endDate": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "datetime'2025-12-31T00:00:00'"
+                            }
+                          }
+                        },
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Between'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "INVOICE_DATE"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "INVOICE_DATE"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "03bc8c6b934758cf8a0d": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "9818b5bde6a5b781029e",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "MATERIAL_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "MATERIAL_NUMBER"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "cb90427595c0b7e40833": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "659f75c7206025e7073e",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "SOLD_TO_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "SOLD_TO_NUMBER"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "82c1601f084e391c0156": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "001b91809ebe70940d52",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_ID"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_ID"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "9585f7d72ceab37d573d": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "1b2f807807bce0b58449": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {}
+            }
+          },
+          "38cd93159336b3d79e84": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "47079bf6b32034ba2361": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "e3393ee554103244dccb": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "61503b23eee9e8b1f0fe": {
+            "singleVisual": {
+              "visualType": "azureMap",
+              "objects": {},
+              "projections": {
+                "Size": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Measure"
+                        }
+                      },
+                      "Property": "Total Calls MQY"
+                    }
+                  }
+                ],
+                "Y": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "DIM_CUST"
+                        }
+                      },
+                      "Property": "Latitude"
+                    }
+                  }
+                ],
+                "X": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "DIM_CUST"
+                        }
+                      },
+                      "Property": "Longitude"
+                    }
+                  }
+                ]
+              },
+              "parameters": {
+                "Size": [
+                  {
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Parameter1"
+                          }
+                        },
+                        "Property": "Parameter1"
+                      }
+                    },
+                    "index": 0,
+                    "length": 1
+                  }
+                ]
+              },
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "1bd4ed40f3b95cf0e172": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "35dc518f2a7ac3d32b47",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "INVOICE_QUANTITY"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "9fd6e802b654fd122d5f",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "BATCH_NUMBER"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "a55aa43514a9305a4473",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "BILLING_TYPE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "d59ca37e54d6ebab5607",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "DISTRIBUTION_CHANNEL"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "5c79c9e258e7e8d19f6e",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "DOCUMENT_CURRENCY"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "882c238cf2a8b047a6cf",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "GPO_FEES_RATE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "fc8e5e22ae6745db098d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "GPO_FEES_UNIT"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "9bee957f91309acd3cfd",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "GPO_REBATE_RATE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "226588d6ef71d272ce22",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "GPO_REBATE_UNIT"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "5816098cd1168ad07010",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "INVOICE_DATE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "5677ab1b8c786b31693f",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "INVOICE_ITEM"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "05586f0f7655ede8e5b1",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "INVOICE_NUMBER"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "27bffb6991a608aaf7eb",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "LIST_PRICE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "5f0414be7f098bbda6b9",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "MATERIAL_GROUP"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "a96921221745b2fd3abb",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "MATERIAL_NUMBER"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "cc60b3a5d46d33f45875",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "NAME_PATIENT_CODE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "0f455cf5c168d3c9dc06",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "NDC_NUMBER"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "c4e1a46082f9c584bd71",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_CITY"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "0072a1ab04cc024159f6",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_COUNTRY"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "71889253fc69ba89b7b2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_DEA_NUMBER"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "d2fcd983da90d9b254a8",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_GPO_ID"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "e1c804f5fdc2a748b013",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_NAME"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "115bef8c4fa0de627ac7",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_NAME2"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "27dc5be102c804a505b6",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_ID"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "e1f7e5aa3bfd58ab4b40",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_POSTAL_CODE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "1d8d042dfa2957013671",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_REGION"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "55310d3503c638a94996",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PARTICIPANT_STREET"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "80fde298bb3fb50c1ea3",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PAYER_NAME"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "46ee758e98d4ff68f226",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PAYER_NUMBER"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "c9fcd0f577f086adb0ef",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PRICING_DATE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "e370eb343a6af1cc3f73",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "PROFIT_CENTER"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "2b10050d5774fc66c480",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "CUSTOMER_PO_NUMBER"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "df79de3a4808545c12a2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "SALES_ORGANIZATION"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "c5b85777f7ec30c85a66",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "SALES_UNIT"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "5c6e436f60c0febbf444",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "SOLD_TO_NAME"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "6e064a63777828be3ad0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "SOLD_TO_NUMBER"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "842b5169096f57779258",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "TOTAL_GPO_FEES"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "5c4f6661c1ea17d3204c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "TOTAL_GPO_PAYMENT"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "3a29214fa2d6d14e93ac",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "TOTAL_GPO_REBATE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "1af227cebefeb2a2075a",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "TOTAL_VALUE"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "058da727ee5ae2b553ab",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "VENDOR_GPO_NO"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "49ad57b19911d7bc8528",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Table"
+                        }
+                      },
+                      "Property": "VENDOR_NAME1"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "1a91b1ee734065098d45",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "SALES_ORGANIZATION"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8648e2dc8d034dd378cc",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "DISTRIBUTION_CHANNEL"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7db7e54f485a46226508",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "INVOICE_DATE"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ce1a921ee9e11060e806",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PRICING_DATE"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "c9d36ce05e420ac1c000",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "SOLD_TO_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "1fbfa8c4daac746d577b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "SOLD_TO_NAME"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "58cde26860ccbb843422",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PAYER_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8c7e4e5f4e01d94889db",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PAYER_NAME"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "62f7d224c8d3c4ced348",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_ID"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f486cf160a473541ceed",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_NAME"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9f5bfb80920d0026abba",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_NAME2"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b6f4f84534bb31bcd293",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_STREET"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b162128ed7b0a37650ac",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_CITY"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "57f04062a32d4516313a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_POSTAL_CODE"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "e903060cca2bd009e7d0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_REGION"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "2747eb369b0a00dbb103",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_COUNTRY"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f97f527bbb3b91b01381",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_DEA_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b843f0020a077398a214",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PARTICIPANT_GPO_ID"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "e731508f23d55b3d3b58",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "BILLING_TYPE"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "e382bc7075e70733abce",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "CUSTOMER_PO_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "6b29c856770e3982e4e9",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "INVOICE_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f1d149c084dca5dea888",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "INVOICE_ITEM"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5d2e23772d147bc2231e",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "INVOICE_QUANTITY"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "04f0f49690c9645a8672",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "SALES_UNIT"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "c8c73400e7da7a01b8ce",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "MATERIAL_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "362833f1c55c0d2ba3e5",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "NDC_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f3bc8a041601302a3c06",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "MATERIAL_GROUP"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "bcf671529031cd36b6ea",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "BATCH_NUMBER"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8fd029de0dbb3d3ee617",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "LIST_PRICE"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3a7bdced130c00d5c388",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "TOTAL_VALUE"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f8c8ff8271b71c04c668",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "DOCUMENT_CURRENCY"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "237c3d80200304e886d2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "GPO_REBATE_RATE"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "781187d06217db86a089",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "GPO_REBATE_UNIT"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "6457e9c842b1927ba91c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "TOTAL_GPO_REBATE"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "51ec3ee3c04e2eebad00",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "GPO_FEES_RATE"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f2aa17576bd1cc07c533",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "GPO_FEES_UNIT"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "306d051edba60696359c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "TOTAL_GPO_FEES"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "4bf787010d5e415c8bb0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "TOTAL_GPO_PAYMENT"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ddddff374c7d8c596cea",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "PROFIT_CENTER"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "fb1056443713c08e889a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "VENDOR_GPO_NO"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "d7835e7529a5007dc3b6",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "VENDOR_NAME1"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "acb1d59f05d34d7780a0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Invoice_Wo_Chargeback"
+                        }
+                      },
+                      "Property": "NAME_PATIENT_CODE"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "tableEx",
+              "objects": {}
+            }
+          },
+          "79a91f27c78a539c6020": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "2bb32a58ed47bed15d50": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

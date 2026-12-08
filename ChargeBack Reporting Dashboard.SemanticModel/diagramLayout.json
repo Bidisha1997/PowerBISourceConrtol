@@ -1,0 +1,110 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 2733.7873914275469,
+        "y": 608.95671554013882
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 4347.5120943471375,
+            "y": 1436.3229397946602
+          },
+          "nodeIndex": "Refresh Date Time",
+          "nodeLineageTag": "1d1a52f8-b413-4723-8d45-379384f08abe",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 3940.91724286354,
+            "y": 1528.1690799410162
+          },
+          "nodeIndex": "Chargeback_Table",
+          "nodeLineageTag": "adfd5694-2552-4940-9d34-4e8f05cf72ec",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 4209.5536560035816,
+            "y": 1068.6581638568291
+          },
+          "nodeIndex": "Invoice_Table",
+          "nodeLineageTag": "75524db9-edd6-4688-85f5-c585f3ffcb60",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 3906.0000000000005,
+            "y": 1137.6020593492385
+          },
+          "nodeIndex": "Chargeback_Table with query",
+          "nodeLineageTag": "c859d23d-a95f-413b-b036-818844b769e7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 725.512094347137,
+            "y": 930.66593187341107
+          },
+          "nodeIndex": "Invoice_Wo_Chargeback",
+          "nodeLineageTag": "401c0f71-ec25-4b34-b839-1234844128d0",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3906.0000000000005,
+            "y": 608.97355132493965
+          },
+          "nodeIndex": "DIM_EMP_RSTR",
+          "nodeLineageTag": "5230ec19-389b-4968-8457-ee6a69601f34",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "Super User",
+          "nodeLineageTag": "12f2c13e-b768-4a97-bf42-194abd81e57c",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 71.597863833929836,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

@@ -1,0 +1,321 @@
+table 'Chargeback_Table with query'
+	lineageTag: c859d23d-a95f-413b-b036-818844b769e7
+
+	measure 'Welcome User' =
+			
+			VAR UserEmail = USERPRINCIPALNAME()
+			
+			VAR NameFromEmp =
+			    CALCULATE (
+			        MAX ( DIM_EMP_RSTR[Employee] ),      -- adjust column name
+			        DIM_EMP_RSTR[EMPLOYEE_EMAIL] = UserEmail,      -- adjust column name
+			        REMOVEFILTERS ( DIM_EMP_RSTR )
+			    )
+			
+			VAR EmpName =
+			    COALESCE (NameFromEmp, "Guest" )
+			
+			RETURN
+			"Welcome, " & EmpName
+		lineageTag: ba2832e5-400e-45a0-a08e-6d86195144ee
+
+	column 'Invoice No.'
+		dataType: string
+		lineageTag: a2eaba39-9111-44b8-8a5d-1becc8b32d06
+		summarizeBy: none
+		sourceColumn: Invoice No.
+
+		annotation SummarizationSetBy = Automatic
+
+	column Item
+		dataType: string
+		lineageTag: 35179c6b-fd49-4c91-b8ce-182db8c6b911
+		summarizeBy: none
+		sourceColumn: Item
+
+		annotation SummarizationSetBy = Automatic
+
+	column Material
+		dataType: string
+		lineageTag: 064f4a95-7522-4831-893d-24e16e610fbd
+		summarizeBy: none
+		sourceColumn: Material
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'NDC ID'
+		dataType: string
+		lineageTag: e73c5ca9-e749-4908-8600-105f5bc126d4
+		summarizeBy: none
+		sourceColumn: NDC ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Material Description'
+		dataType: string
+		lineageTag: 275935da-c013-46ed-993b-f3b0713acf63
+		summarizeBy: none
+		sourceColumn: Material Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: double
+		lineageTag: 9481c220-75d8-41dd-8c07-21e1c5d3c4f7
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Billing Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: c8eddbd3-7913-4503-98c3-24b2a7a6d027
+		summarizeBy: none
+		sourceColumn: Billing Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ship-To
+		dataType: string
+		lineageTag: ba112daf-6a39-4200-8104-4687ec091f20
+		summarizeBy: none
+		sourceColumn: Ship-To
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ship-To-Desc
+		dataType: string
+		lineageTag: a5f2713b-7d53-40c5-b90e-fc73cf5b8038
+		summarizeBy: none
+		sourceColumn: Ship-To-Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'WAC Price'
+		dataType: double
+		lineageTag: b6014165-b576-4bcd-955e-c7212acedce3
+		summarizeBy: sum
+		sourceColumn: WAC Price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'GL Account'
+		dataType: string
+		lineageTag: cf776c0f-b27f-4e73-a099-5061e60d7955
+		summarizeBy: none
+		sourceColumn: GL Account
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IC Sold To ID'
+		dataType: string
+		lineageTag: e276bc8d-cc58-4f02-9d81-16a9de2fa102
+		summarizeBy: none
+		sourceColumn: IC Sold To ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IC Sold To Name'
+		dataType: string
+		lineageTag: 708c5e55-89a9-4ad1-97eb-863e6410f085
+		summarizeBy: none
+		sourceColumn: IC Sold To Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IC Ship To ID'
+		dataType: string
+		lineageTag: 09618838-d87e-4084-9269-a63e06eef573
+		summarizeBy: none
+		sourceColumn: IC Ship To ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IC Ship To Name'
+		dataType: string
+		lineageTag: d36f06e8-43e0-48c9-9ad5-bfc25777fc8d
+		summarizeBy: none
+		sourceColumn: IC Ship To Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IC Product ID'
+		dataType: string
+		lineageTag: 301482d6-9e07-4d15-80b9-ad3f0e16eacb
+		summarizeBy: none
+		sourceColumn: IC Product ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IC Product Name'
+		dataType: string
+		lineageTag: b9d4dcca-af91-43e0-a985-7ab9aa8e377c
+		summarizeBy: none
+		sourceColumn: IC Product Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IC Qty'
+		dataType: double
+		lineageTag: d4cb0230-4a5a-4a22-8fb2-6adb92df7c97
+		summarizeBy: sum
+		sourceColumn: IC Qty
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'IC Invoice Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: a8205981-4b94-4283-a3c0-4ca40531e906
+		summarizeBy: none
+		sourceColumn: IC Invoice Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Review ID'
+		dataType: string
+		lineageTag: 65aae311-1c71-47c5-94e0-32fdb4e12803
+		summarizeBy: none
+		sourceColumn: Review ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Review Description'
+		dataType: string
+		lineageTag: f1130671-62d5-4b33-95f9-5e53e88c65f4
+		summarizeBy: none
+		sourceColumn: Review Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SAP Invoice Amount'
+		dataType: double
+		lineageTag: 8b852476-beeb-480f-ae2b-85d05f4959c0
+		summarizeBy: sum
+		sourceColumn: SAP Invoice Amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Bill-To
+		dataType: string
+		lineageTag: 329d0ca5-230a-4664-8f88-5d0a981c3881
+		summarizeBy: none
+		sourceColumn: Bill-To
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bill-To-Desc
+		dataType: string
+		lineageTag: 050be563-05ea-4142-bc5a-e35aff417f51
+		summarizeBy: none
+		sourceColumn: Bill-To-Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bill Doc Type'
+		dataType: string
+		lineageTag: 9ac18f51-7c0e-4ad6-9401-e3d03c1c92df
+		summarizeBy: none
+		sourceColumn: Bill Doc Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Contract Price'
+		dataType: double
+		lineageTag: 974fc01c-771a-4cd0-8636-638ccaa08850
+		summarizeBy: sum
+		sourceColumn: Contract Price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Memo No.'
+		dataType: string
+		lineageTag: 8e9ba939-6b52-4b88-8fc7-03747ba9b4f0
+		summarizeBy: none
+		sourceColumn: Memo No.
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IC Credit Memo Amount'
+		dataType: double
+		lineageTag: 0ed49b27-e4a6-4c2d-936f-f0faf4ac25bb
+		summarizeBy: sum
+		sourceColumn: IC Credit Memo Amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Calculated Chargeback Amount'
+		dataType: double
+		lineageTag: 70c2e703-5d36-46af-af87-735bc4dd7370
+		summarizeBy: sum
+		sourceColumn: Calculated Chargeback Amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Chargeback Difference'
+		dataType: double
+		lineageTag: 80e67130-23be-4614-8dc4-ceff2a9d7175
+		summarizeBy: sum
+		sourceColumn: Chargeback Difference
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Chargeback Invoice #'
+		dataType: string
+		lineageTag: d2697211-cdd2-4c54-ba02-27c0a5a56c91
+		summarizeBy: none
+		sourceColumn: Chargeback Invoice #
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Chargeback Line'
+		dataType: string
+		lineageTag: 72421278-3676-4e1f-a090-4d4b6cf3a822
+		summarizeBy: none
+		sourceColumn: Chargeback Line
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Contract ID'
+		dataType: string
+		lineageTag: 44e1d924-7b3b-4a64-b4b9-77b99e34eaae
+		summarizeBy: none
+		sourceColumn: Contract ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Chargeback_Table with query' = m
+		mode: import
+		source =
+				let
+				    Source = Value.NativeQuery(Snowflake.Databases("sja52241.us-east-1.privatelink.snowflakecomputing.com","ALXN_ADP_PRD_WH",[Implementation="2.0"]){[Name="ALXN_ADP_PRD_DB"]}[Data], "with invc as (#(lf)#(lf)    select * exclude (return_invoice, return_invoice_item, return_order, return_item)#(lf)#(lf)    from commercial.V_SAP_INVC#(lf)#(lf)    qualify row_number() over (partition by invoice_number, invoice_item order by invoice_date desc) = 1#(lf)#(lf))#(lf) #(lf)select #(lf)#(lf)invc.invoice_number as ""Invoice No."",#(lf)#(lf)chgbk.original_invoice_reference as ""Chargeback Invoice #"",#(lf)#(lf)invc.invoice_item as ""Item"",#(lf)#(lf)chgbk.original_invoice_reference_item as ""Chargeback Line"",#(lf)#(lf)invc.material_number as ""Material"",#(lf)#(lf)invc.ndc_number as ""NDC ID"",#(lf)#(lf)invc.material_description as ""Material Description"",#(lf)#(lf)invc.invoice_quantity as ""Quantity"",#(lf)#(lf)invc.invoice_date as ""Billing Date"",#(lf)#(lf)invc.total_value as ""SAP Invoice Amount"",#(lf)#(lf)invc.sold_to_number as ""Bill-To"",#(lf)#(lf)invc.sold_to_name as ""Bill-To-Desc"",#(lf)#(lf)invc.participant_id as ""Ship-To"",#(lf)#(lf)invc.participant_name as ""Ship-To-Desc"",#(lf)#(lf)invc.billing_type as ""Bill Doc Type"",#(lf)#(lf)invc.list_price as ""WAC Price"",#(lf)#(lf)chgbk.wac_price as ""Contract Price"",#(lf)#(lf)chgbk.contract_id as ""Contract ID"",#(lf)#(lf)chgbk.sold_to as ""IC Sold To ID"",#(lf)#(lf)chgbk.sold_to_desc as ""IC Sold To Name"",#(lf)#(lf)chgbk.ship_to as ""IC Ship To ID"",#(lf)#(lf)chgbk.ship_to_desc as ""IC Ship To Name"",#(lf)#(lf)chgbk.ndc as ""IC Product ID"",#(lf)#(lf)chgbk.material_text as ""IC Product Name"",#(lf)#(lf)chgbk.chargeback_qty as ""IC Qty"",#(lf)#(lf)chgbk.bill_date as ""IC Invoice Date"",#(lf)#(lf)chgbk.chargeback_invoice_no as ""Memo No."",#(lf)#(lf)chgbk.gl_account as ""GL Account"",#(lf)#(lf)chgbk.chargeback_amt as ""IC Credit Memo Amount"",#(lf)#(lf)(invc.list_price - chgbk.wac_price) * invc.invoice_quantity AS ""Calculated Chargeback Amount"",#(lf)#(lf)((invc.list_price - chgbk.wac_price) * invc.invoice_quantity) - chgbk.chargeback_amt AS ""Chargeback Difference"",#(lf)#(lf)chgbk.review_id as ""Review ID"",#(lf)#(lf)chgbk.review_id_desc as ""Review Description""#(lf)#(lf)from commercial.V_SAP_CHRGBK as chgbk#(lf)#(lf)left join invc#(lf)#(lf)    on chgbk.original_invoice_reference = invc.invoice_number#(lf)#(lf)   and chgbk.original_invoice_reference_item = invc.invoice_item", null, [EnableFolding=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(Source,{{"IC Invoice Date", type date}}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Changed Type1",{{"IC Invoice Date", type date}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

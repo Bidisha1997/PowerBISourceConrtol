@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Survey",
+  "name": "bf80fc3d509c10362489",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "89b4eef2461046469c69",
+      "aff40f31c55571828d94",
+      "e78b93d6acaf00636a7c",
+      "df9ff6e4fa1023097880",
+      "f5e1ed64d24691b04807",
+      "cc54ab060897e61fe269"
+    ]
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "61c34268c5592c245413",
+    "sections": {
+      "61c34268c5592c245413": {
+        "visualContainers": {}
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

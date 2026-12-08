@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ChargeBack Reporting Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "83825d3d-1f2a-4821-ae95-3e2f363b2c0f"
+  }
+}

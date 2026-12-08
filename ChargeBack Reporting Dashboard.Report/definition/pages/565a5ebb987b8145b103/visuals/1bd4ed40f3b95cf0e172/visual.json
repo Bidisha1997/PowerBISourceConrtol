@@ -1,0 +1,1429 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "1bd4ed40f3b95cf0e172",
+  "position": {
+    "x": 41.813083015547079,
+    "y": 155.71768847169258,
+    "z": 14000,
+    "height": 569.52302728072743,
+    "width": 1283.2290994426517,
+    "tabOrder": 15000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "SALES_ORGANIZATION"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.SALES_ORGANIZATION",
+              "nativeQueryRef": "Sales Organization1",
+              "displayName": "Sales Organization"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "DISTRIBUTION_CHANNEL"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.DISTRIBUTION_CHANNEL",
+              "nativeQueryRef": "Distribution Channel1",
+              "displayName": "Distribution Channel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "INVOICE_DATE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.INVOICE_DATE",
+              "nativeQueryRef": "Invoice date1",
+              "displayName": "Invoice date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PRICING_DATE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PRICING_DATE",
+              "nativeQueryRef": "Pricing Date1",
+              "displayName": "Pricing Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "SOLD_TO_NUMBER"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.SOLD_TO_NUMBER",
+              "nativeQueryRef": "Sold to Number1",
+              "displayName": "Sold to Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "SOLD_TO_NAME"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.SOLD_TO_NAME",
+              "nativeQueryRef": "Sold to Name1",
+              "displayName": "Sold to Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PAYER_NUMBER"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PAYER_NUMBER",
+              "nativeQueryRef": "Payer Number1",
+              "displayName": "Payer Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PAYER_NAME"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PAYER_NAME",
+              "nativeQueryRef": "Payer Name1",
+              "displayName": "Payer Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_ID"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_ID",
+              "nativeQueryRef": "Participant No1",
+              "displayName": "Participant No"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_NAME"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_NAME",
+              "nativeQueryRef": "Participant Name1",
+              "displayName": "Participant Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_NAME2"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_NAME2",
+              "nativeQueryRef": "Participant Name 21",
+              "displayName": "Participant Name 2"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_STREET"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_STREET",
+              "nativeQueryRef": "Participant Street ",
+              "displayName": "Participant Street "
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_CITY"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_CITY",
+              "nativeQueryRef": "Participant City1",
+              "displayName": "Participant City"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_POSTAL_CODE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_POSTAL_CODE",
+              "nativeQueryRef": "Participant Postal Code1",
+              "displayName": "Participant Postal Code"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_REGION"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_REGION",
+              "nativeQueryRef": "Participant Region (State, Province)1",
+              "displayName": "Participant Region (State, Province)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_COUNTRY"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_COUNTRY",
+              "nativeQueryRef": "Participant Country1",
+              "displayName": "Participant Country"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_DEA_NUMBER"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_DEA_NUMBER",
+              "nativeQueryRef": "Participant DEA Number1",
+              "displayName": "Participant DEA Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PARTICIPANT_GPO_ID"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PARTICIPANT_GPO_ID",
+              "nativeQueryRef": "Participant GPO ID1",
+              "displayName": "Participant GPO ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "BILLING_TYPE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.BILLING_TYPE",
+              "nativeQueryRef": "Billing Type1",
+              "displayName": "Billing Type"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "CUSTOMER_PO_NUMBER"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.CUSTOMER_PO_NUMBER",
+              "nativeQueryRef": "Purchase Order Number1",
+              "displayName": "Purchase Order Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "INVOICE_NUMBER"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.INVOICE_NUMBER",
+              "nativeQueryRef": "Invoice Number1",
+              "displayName": "Invoice Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "INVOICE_ITEM"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.INVOICE_ITEM",
+              "nativeQueryRef": "Invoice Item1",
+              "displayName": "Invoice Item"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "INVOICE_QUANTITY"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.INVOICE_QUANTITY",
+              "nativeQueryRef": "Actual Invoiced Quantity1",
+              "displayName": "Actual Invoiced Quantity"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "SALES_UNIT"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.SALES_UNIT",
+              "nativeQueryRef": "Sales Unit1",
+              "displayName": "Sales Unit"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "MATERIAL_NUMBER"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.MATERIAL_NUMBER",
+              "nativeQueryRef": "Material Number1",
+              "displayName": "Material Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "NDC_NUMBER"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.NDC_NUMBER",
+              "nativeQueryRef": "NDC Number1",
+              "displayName": "NDC Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "MATERIAL_GROUP"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.MATERIAL_GROUP",
+              "nativeQueryRef": "Material Group1",
+              "displayName": "Material Group"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "BATCH_NUMBER"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.BATCH_NUMBER",
+              "nativeQueryRef": "Batch Number1",
+              "displayName": "Batch Number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "LIST_PRICE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.LIST_PRICE",
+              "nativeQueryRef": "List Price of Item1",
+              "displayName": "List Price of Item"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "TOTAL_VALUE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.TOTAL_VALUE",
+              "nativeQueryRef": "Total Price1",
+              "displayName": "Total Price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "DOCUMENT_CURRENCY"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.DOCUMENT_CURRENCY",
+              "nativeQueryRef": "Document Currency1",
+              "displayName": "Document Currency"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "GPO_REBATE_RATE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.GPO_REBATE_RATE",
+              "nativeQueryRef": "GPO Rebate Rate1",
+              "displayName": "GPO Rebate Rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "GPO_REBATE_UNIT"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.GPO_REBATE_UNIT",
+              "nativeQueryRef": "GPO Rebate Unit",
+              "displayName": "GPO Rebate Unit"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "TOTAL_GPO_REBATE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.TOTAL_GPO_REBATE",
+              "nativeQueryRef": "Total GPO Rebate1",
+              "displayName": "Total GPO Rebate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "GPO_FEES_RATE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.GPO_FEES_RATE",
+              "nativeQueryRef": "GPO Fees Rate1",
+              "displayName": "GPO Fees Rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "GPO_FEES_UNIT"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.GPO_FEES_UNIT",
+              "nativeQueryRef": "GPO Fees Unit1",
+              "displayName": "GPO Fees Unit"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "TOTAL_GPO_FEES"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.TOTAL_GPO_FEES",
+              "nativeQueryRef": "Total GPO Fees1",
+              "displayName": "Total GPO Fees"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "TOTAL_GPO_PAYMENT"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.TOTAL_GPO_PAYMENT",
+              "nativeQueryRef": "Total GPO Payment1",
+              "displayName": "Total GPO Payment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "PROFIT_CENTER"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.PROFIT_CENTER",
+              "nativeQueryRef": "Profit Center1",
+              "displayName": "Profit Center"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "VENDOR_GPO_NO"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.VENDOR_GPO_NO",
+              "nativeQueryRef": "Vendor / GPO No1",
+              "displayName": "Vendor / GPO No"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "VENDOR_NAME1"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.VENDOR_NAME1",
+              "nativeQueryRef": "Vendor Name",
+              "displayName": "Vendor Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Invoice_Wo_Chargeback"
+                    }
+                  },
+                  "Property": "NAME_PATIENT_CODE"
+                }
+              },
+              "queryRef": "Invoice_Wo_Chargeback.NAME_PATIENT_CODE",
+              "nativeQueryRef": "Name/Patient Code1",
+              "displayName": "Name/Patient Code"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Invoice_Wo_Chargeback"
+                  }
+                },
+                "Property": "INVOICE_DATE"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "35dc518f2a7ac3d32b47",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "INVOICE_QUANTITY"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "9fd6e802b654fd122d5f",
+        "ordinal": 1,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "BATCH_NUMBER"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "a55aa43514a9305a4473",
+        "ordinal": 2,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "BILLING_TYPE"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "d59ca37e54d6ebab5607",
+        "ordinal": 3,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "DISTRIBUTION_CHANNEL"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "5c79c9e258e7e8d19f6e",
+        "ordinal": 4,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "DOCUMENT_CURRENCY"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "882c238cf2a8b047a6cf",
+        "ordinal": 5,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "GPO_FEES_RATE"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "fc8e5e22ae6745db098d",
+        "ordinal": 6,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "GPO_FEES_UNIT"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "9bee957f91309acd3cfd",
+        "ordinal": 7,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "GPO_REBATE_RATE"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "226588d6ef71d272ce22",
+        "ordinal": 8,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "GPO_REBATE_UNIT"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "5816098cd1168ad07010",
+        "ordinal": 9,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "INVOICE_DATE"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "5677ab1b8c786b31693f",
+        "ordinal": 10,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "INVOICE_ITEM"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "05586f0f7655ede8e5b1",
+        "ordinal": 11,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "INVOICE_NUMBER"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "27bffb6991a608aaf7eb",
+        "ordinal": 12,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "LIST_PRICE"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "5f0414be7f098bbda6b9",
+        "ordinal": 13,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "MATERIAL_GROUP"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "a96921221745b2fd3abb",
+        "ordinal": 14,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "MATERIAL_NUMBER"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "cc60b3a5d46d33f45875",
+        "ordinal": 15,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "NAME_PATIENT_CODE"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "0f455cf5c168d3c9dc06",
+        "ordinal": 16,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "NDC_NUMBER"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "c4e1a46082f9c584bd71",
+        "ordinal": 17,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_CITY"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "0072a1ab04cc024159f6",
+        "ordinal": 18,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_COUNTRY"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "71889253fc69ba89b7b2",
+        "ordinal": 19,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_DEA_NUMBER"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "d2fcd983da90d9b254a8",
+        "ordinal": 20,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_GPO_ID"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "e1c804f5fdc2a748b013",
+        "ordinal": 21,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_NAME"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "115bef8c4fa0de627ac7",
+        "ordinal": 22,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_NAME2"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "27dc5be102c804a505b6",
+        "ordinal": 23,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_ID"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "e1f7e5aa3bfd58ab4b40",
+        "ordinal": 24,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_POSTAL_CODE"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "1d8d042dfa2957013671",
+        "ordinal": 25,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_REGION"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "55310d3503c638a94996",
+        "ordinal": 26,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PARTICIPANT_STREET"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "80fde298bb3fb50c1ea3",
+        "ordinal": 27,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PAYER_NAME"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "46ee758e98d4ff68f226",
+        "ordinal": 28,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PAYER_NUMBER"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "c9fcd0f577f086adb0ef",
+        "ordinal": 29,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PRICING_DATE"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "e370eb343a6af1cc3f73",
+        "ordinal": 30,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "PROFIT_CENTER"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "2b10050d5774fc66c480",
+        "ordinal": 31,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "CUSTOMER_PO_NUMBER"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "df79de3a4808545c12a2",
+        "ordinal": 32,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "SALES_ORGANIZATION"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "c5b85777f7ec30c85a66",
+        "ordinal": 33,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "SALES_UNIT"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "5c6e436f60c0febbf444",
+        "ordinal": 34,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "SOLD_TO_NAME"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "6e064a63777828be3ad0",
+        "ordinal": 35,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "SOLD_TO_NUMBER"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "842b5169096f57779258",
+        "ordinal": 36,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "TOTAL_GPO_FEES"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "5c4f6661c1ea17d3204c",
+        "ordinal": 37,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "TOTAL_GPO_PAYMENT"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "3a29214fa2d6d14e93ac",
+        "ordinal": 38,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "TOTAL_GPO_REBATE"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "1af227cebefeb2a2075a",
+        "ordinal": 39,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "TOTAL_VALUE"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "058da727ee5ae2b553ab",
+        "ordinal": 40,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "VENDOR_GPO_NO"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "49ad57b19911d7bc8528",
+        "ordinal": 41,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Invoice_Table"
+              }
+            },
+            "Property": "VENDOR_NAME1"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  }
+}

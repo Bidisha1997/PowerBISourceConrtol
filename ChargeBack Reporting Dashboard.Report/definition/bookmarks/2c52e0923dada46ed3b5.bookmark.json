@@ -1,0 +1,44 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Insights",
+  "name": "2c52e0923dada46ed3b5",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "9583fe5028ac1ccdc481",
+      "eb98c8f0906de3105793",
+      "608a5186e33a84b9986e",
+      "6639222145e9e3e82b49",
+      "072e9c988cb6f3d4a1fc",
+      "576266fdbd5db4908803",
+      "7da48aeef44c528812e3",
+      "20ad4f3ff8df39106f12"
+    ]
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "6fa1652758cf1fef5c06",
+    "sections": {
+      "6fa1652758cf1fef5c06": {
+        "visualContainers": {}
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
